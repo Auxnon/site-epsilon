@@ -1,12 +1,12 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import Pane from './components/Pane'
-import Menu from './components/Menu'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { useState } from "react";
+import reactLogo from "./assets/react.svg";
+import Pane from "./components/Pane";
+import Menu from "./components/Menu";
+import viteLogo from "/vite.svg";
+import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   return (
     <>
@@ -30,9 +30,12 @@ function App() {
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
-       <Pane><Menu></Menu></Pane>
+      <Pane>
+        <Menu>test</Menu>
+        <Menu>test2</Menu>
+      </Pane>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
